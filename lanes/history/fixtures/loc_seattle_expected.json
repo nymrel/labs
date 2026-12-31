@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Historical context lead: Seattle, Washington, United States · waterfront activity (1900–1910)",
+    "score": 0.756,
+    "reasons": [
+      "Same normalized city/region/country: Seattle, Washington, United States.",
+      "Shared controlled subject: waterfront activity.",
+      "Date intervals overlap; record windows preserved.",
+      "Different reviewed origin groups; duplicated editions and same-origin copies do not count."
+    ],
+    "evidence": [
+      {
+        "source_id": "2007663014",
+        "source_url": "https://www.loc.gov/item/2007663014/",
+        "kind": "photograph",
+        "year_start": 1907,
+        "year_end": 1907,
+        "date_precision": "approximate",
+        "city": "seattle",
+        "region": "washington",
+        "country": "united states",
+        "matched_topics": [
+          "waterfront activity"
+        ],
+        "provenance_group": "romans-photographic-company",
+        "rights": "no_known_restrictions",
+        "synthetic": false,
+        "observed_values": {
+          "year_start": 1907,
+          "year_end": 1907,
+          "date_precision": "approximate"
+        }
+      },
+      {
+        "source_id": "2016809579",
+        "source_url": "https://www.loc.gov/item/2016809579/",
+        "kind": "photograph",
+        "year_start": 1900,
+        "year_end": 1910,
+        "date_precision": "range",
+        "city": "seattle",
+        "region": "washington",
+        "country": "united states",
+        "matched_topics": [
+          "waterfront activity"
+        ],
+        "provenance_group": "detroit-publishing-company",
+        "rights": "no_known_restrictions",
+        "synthetic": false,
+        "observed_values": {
+          "year_start": 1900,
+          "year_end": 1910,
+          "date_precision": "range"
+        }
+      }
+    ],
+    "limitations": [
+      "A review lead for shared historical context, not proof the records show the same event, object, or scene.",
+      "No geocoding, image matching, archival originality check, or new historical fact is claimed.",
+      "A reviewer must inspect originals, rights and provenance before using a hypothesis; rights status is not a media license.",
+      "Priority score is a deterministic heuristic, not a confidence probability.",
+      "Approximate or interval dates cannot establish exact chronology."
+    ]
+  }
+]

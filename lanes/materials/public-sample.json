@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "solar_bandgap", "material": "Si",
+    "band_gap_ev": 1.1, "method":"table_unspecified",
+    "data_status": "public_source_excerpt", "source_id":"DOE-WBG-factsheet-table-Si",
+    "source_url":"https://www1.eere.energy.gov/manufacturing/rd/pdfs/wide_bandgap_semiconductors_factsheet.pdf#page=1"
+  },
+  {
+    "kind": "solar_bandgap", "material": "Ge",
+    "band_gap_ev": 0.7, "method":"table_unspecified",
+    "data_status":"public_source_excerpt", "source_id":"DOE-WBG-factsheet-table-Ge",
+    "source_url":"https://www1.eere.energy.gov/manufacturing/rd/pdfs/wide_bandgap_semiconductors_factsheet.pdf#page=1"
+  },
+  {
+    "kind": "solar_bandgap", "material": "SiC",
+    "band_gap_ev": 3.3, "method":"table_unspecified",
+    "data_status":"public_source_excerpt", "source_id":"DOE-WBG-factsheet-table-SiC",
+    "source_url":"https://www1.eere.energy.gov/manufacturing/rd/pdfs/wide_bandgap_semiconductors_factsheet.pdf#page=1"
+  },
+  {
+    "kind":"battery_cohort","material":"LFP_graphite",
+    "cycles_min":147,"cycles_max":2236,"cell_count":178,"cycle_metric":"reported_test_cycles_range",
+    "data_status":"public_source_excerpt","source_id":"OSTI-1910034-section-2-cohort",
+    "source_url":"https://www.osti.gov/servlets/purl/1910034#page=4"
+  },
+  {
+    "kind":"recycling_share","material":"Al","old_scrap_share_pct":28,"year":2025,
+    "region":"US","share_metric":"equivalent_share_of_apparent_consumption",
+    "data_status":"public_source_excerpt","source_id":"USGS-MCS2026-aluminum-2025e",
+    "source_url":"https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=44"
+  }
+]

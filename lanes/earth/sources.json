@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "source_id": "NASA_POWER_DAILY_MERRA2_PNW_GRID",
+  "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,PRECTOTCORR&community=AG&longitude=-122.5&latitude=47.5&start=20160101&end=20210731&format=JSON&time-standard=UTC",
+  "source_documentation": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/",
+  "methodology": "https://power.larc.nasa.gov/docs/methodology/",
+  "source_attribution": "NASA Langley Research Center POWER Project, funded through the NASA Earth Science Division; meteorological data derived from NASA GMAO MERRA-2.",
+  "rights_reference": "https://registry.opendata.aws/nasa-power/",
+  "citation_guide": "https://power.larc.nasa.gov/docs/referencing/",
+  "license": "NASA POWER data freely accessible with requested attribution; registry lists CC BY 4.0; data retains original rights, not code license.",
+  "region": "Pacific Northwest regional grid cell",
+  "latitude": 47.5,
+  "longitude": -122.5,
+  "spatial_scope": "Coarse source-native meteorological grid, not an individual station or facility",
+  "time_standard": "UTC",
+  "start_date": "2016-01-01",
+  "end_date": "2021-07-31",
+  "baseline_years": [2016, 2017, 2018, 2019, 2020],
+  "target_year": 2021,
+  "target_start": "2021-06-01",
+  "target_end": "2021-07-31",
+  "metrics": {
+    "T2M_MAX": {"units": "C", "name": "daily maximum air temperature"},
+    "PRECTOTCORR": {"units": "mm/day", "name": "daily corrected precipitation"}
+  },
+  "fixture": "fixtures/nasa_power_pnw_2016_2021.json",
+  "fixture_sha256": "70a9a873855aaf73d717ca96c47bbb9bbf5ef5cabeccd2335f3cb62d4ff0a0db",
+  "fixture_retrieved_utc": "2026-12-31",
+  "fixture_bytes": 66814,
+  "fixture_api_version": "v2.10.6",
+  "known_event_reference": "https://www.climate.gov/news-features/event-tracker/astounding-heat-obliterates-all-time-records-across-pacific-northwest"
+}

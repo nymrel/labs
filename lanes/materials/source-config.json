@@ -1,0 +1,35 @@
+{
+  "scope": "sustainable materials research, no laboratory procedures",
+  "default_mode": "offline",
+  "sources": [
+    {
+      "id": "doe-wbg-semiconductor-reference",
+      "url": "https://www1.eere.energy.gov/manufacturing/rd/pdfs/wide_bandgap_semiconductors_factsheet.pdf#page=1",
+      "sample": "public-sample.json",
+      "access": "public PDF; manual factual table extraction, not continuous feed",
+      "source_terms": "No copied text or figures; government report attribution; verify third-party rights separately."
+    },
+    {
+      "id": "osti-1910034",
+      "url": "https://www.osti.gov/servlets/purl/1910034#page=4",
+      "sample": "public-sample.json",
+      "access": "public report, numerical cohort facts only; underlying cell files not downloaded",
+      "source_terms": "Publication attribution; no assumption of article or raw dataset redistribution license."
+    },
+    {
+      "id": "usgs-mcs2026-aluminum",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=44",
+      "sample": "public-sample.json",
+      "access": "public PDF; numerical estimate from recycling paragraph",
+      "source_terms": "USGS publication attribution; no copied figures."
+    },
+    {
+      "id": "materials-project-summary",
+      "url": "https://docs.materialsproject.org/downloading-data/using-the-api/querying-data",
+      "access": "official API requires user-provided authorized export; not used in sample; no key or network calls",
+      "fields": ["material_id", "formula_pretty", "band_gap", "origins"],
+      "source_terms": "Retain Materials Project attribution, dataset version, task origins, and source license as supplied. Check current terms prior to redistribution.",
+      "normalizer": "lane.normalize_materials_project_summary"
+    }
+  ]
+}

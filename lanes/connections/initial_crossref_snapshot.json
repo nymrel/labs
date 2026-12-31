@@ -1,0 +1,388 @@
+{
+  "queries": [
+    {
+      "cohort": "Satellite/remote-sensing methods",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-31T08:05:44.714085+00:00",
+      "returned": 8,
+      "url": "https://api.crossref.org/works?query.title=remote+sensing+vegetation+drought&rows=8&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Ctype%2CURL&filter=type%3Ajournal-article",
+      "usable": 8
+    },
+    {
+      "cohort": "Plant physiology",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-31T08:05:56.958953+00:00",
+      "returned": 8,
+      "url": "https://api.crossref.org/works?query.title=plant+drought+photosynthesis+vegetation&rows=8&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Ctype%2CURL&filter=type%3Ajournal-article",
+      "usable": 8
+    },
+    {
+      "cohort": "Environmental ecology",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-31T08:06:11.712963+00:00",
+      "returned": 8,
+      "url": "https://api.crossref.org/works?query.title=ecosystem+vegetation+drought+water+stress&rows=8&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Ctype%2CURL&filter=type%3Ajournal-article",
+      "usable": 8
+    }
+  ],
+  "records": [
+    {
+      "doi": "10.11834/jrs.20243374",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Remote sensing of vegetation drought： Current situation and prospects",
+      "venue": "National Remote Sensing Bulletin",
+      "year": 2024
+    },
+    {
+      "doi": "10.1080/15481603.2017.1287397",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Mapping drought-impacted vegetation stress in California using remote sensing",
+      "venue": "GIScience &amp; Remote Sensing",
+      "year": 2017
+    },
+    {
+      "doi": "10.4028/www.scientific.net/amr.356-360.2854",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Using Temperature Vegetation Drought Index for Monitoring Drought Based on Remote Sensing Data",
+      "venue": "Advanced Materials Research",
+      "year": 2011
+    },
+    {
+      "doi": "10.3390/s23042134",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Monitoring Spatiotemporal Vegetation Response to Drought Using Remote Sensing Data",
+      "venue": "Sensors",
+      "year": 2023
+    },
+    {
+      "doi": "10.3390/f12080974",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "satellite",
+        "vegetation"
+      ],
+      "title": "Integrated Evaluation of Vegetation Drought Stress through Satellite Remote Sensing",
+      "venue": "Forests",
+      "year": 2021
+    },
+    {
+      "doi": "10.56093/aaz.v54i3-4.63042",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Assessment of Impact of Drought on Desert Vegetation through Remote Sensing",
+      "venue": "Annals of Arid Zone",
+      "year": 2016
+    },
+    {
+      "doi": "10.12911/22998993/76326",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Drought Detection by Application of Remote Sensing Technology and Vegetation Phenology",
+      "venue": "Journal of Ecological Engineering",
+      "year": 2017
+    },
+    {
+      "doi": "10.1029/2019jg005145",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=remote sensing vegetation drought; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "remote sensing",
+        "vegetation"
+      ],
+      "title": "Drought Impacts on Australian Vegetation During the Millennium Drought Measured With Multisource Spaceborne Remote Sensing",
+      "venue": "Journal of Geophysical Research: Biogeosciences",
+      "year": 2020
+    },
+    {
+      "doi": "10.1002/ldr.3701",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis",
+        "vegetation"
+      ],
+      "title": "Assessing the response of vegetation photosynthesis to meteorological drought across northern China",
+      "venue": "Land Degradation &amp; Development",
+      "year": 2020
+    },
+    {
+      "doi": "10.1016/j.jag.2021.102418",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis",
+        "vegetation"
+      ],
+      "title": "Drought sensitivity of vegetation photosynthesis along the aridity gradient in northern China",
+      "venue": "International Journal of Applied Earth Observation and Geoinformation",
+      "year": 2021
+    },
+    {
+      "doi": "10.1109/jstars.2025.3638905",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis",
+        "vegetation"
+      ],
+      "title": "Diurnal Dynamics of Vegetation Photosynthesis Under Drought Stress in the Qilian Mountains",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "year": 2026
+    },
+    {
+      "doi": "10.3389/fenvs.2022.908875",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis",
+        "vegetation"
+      ],
+      "title": "Evaluating Cumulative Drought Effect on Global Vegetation Photosynthesis Using Numerous GPP Products",
+      "venue": "Frontiers in Environmental Science",
+      "year": 2022
+    },
+    {
+      "doi": "10.17660/actahortic.2013.991.18",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis"
+      ],
+      "title": "UNDERSTANDING PLANT RESPONSES TO DROUGHT: HOW IMPORTANT IS WOODY TISSUE PHOTOSYNTHESIS?",
+      "venue": "Acta Horticulturae",
+      "year": 2013
+    },
+    {
+      "doi": "10.5846/stxb202203290780",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "photosynthesis",
+        "vegetation"
+      ],
+      "title": "Research progress on limiting factors of plant photosynthesis and vegetation productivity",
+      "venue": "Acta Ecologica Sinica",
+      "year": 2023
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2024.172926",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis",
+        "vegetation"
+      ],
+      "title": "Understanding the effects of flash drought on vegetation photosynthesis and potential drivers over China",
+      "venue": "Science of The Total Environment",
+      "year": 2024
+    },
+    {
+      "doi": "10.1093/aobpla/plaf044",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=plant drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "photosynthesis"
+      ],
+      "title": "Does green stem photosynthesis affect plant drought tolerance and recovery in avocado?",
+      "venue": "AoB PLANTS",
+      "year": 2025
+    },
+    {
+      "doi": "10.1071/bt9660257",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "vegetation",
+        "water stress"
+      ],
+      "title": "Water stress on native vegetation during the drought of 1965",
+      "venue": "Australian Journal of Botany",
+      "year": 1966
+    },
+    {
+      "doi": "10.1016/j.agrformet.2017.12.001",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "ecosystem"
+      ],
+      "title": "A drought indicator reflecting ecosystem responses to water availability: The Normalized Ecosystem Drought Index",
+      "venue": "Agricultural and Forest Meteorology",
+      "year": 2018
+    },
+    {
+      "doi": "10.1016/j.jare.2025.06.080",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "ecosystem",
+        "soil moisture",
+        "vegetation"
+      ],
+      "title": "Soil moisture and ecosystem vegetation health effects on drought severity",
+      "venue": "Journal of Advanced Research",
+      "year": 2026
+    },
+    {
+      "doi": "10.1111/gcb.12511",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "ecosystem",
+        "vegetation"
+      ],
+      "title": "When vegetation change alters ecosystem water availability",
+      "venue": "Global Change Biology",
+      "year": 2014
+    },
+    {
+      "doi": "10.1088/1748-9326/5/2/024008",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "vegetation"
+      ],
+      "title": "Drought-induced vegetation stress in southwestern North America",
+      "venue": "Environmental Research Letters",
+      "year": 2010
+    },
+    {
+      "doi": "10.2747/1548-1603.45.1.16",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "vegetation"
+      ],
+      "title": "The Vegetation Drought Response Index (VegDRI): A New Integrated Approach for Monitoring Drought Stress in Vegetation",
+      "venue": "GIScience &amp; Remote Sensing",
+      "year": 2008
+    },
+    {
+      "doi": "10.1111/geb.12472",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "ecosystem",
+        "vegetation"
+      ],
+      "title": "Assessing European ecosystem stability to drought in the vegetation growing season",
+      "venue": "Global Ecology and Biogeography",
+      "year": 2016
+    },
+    {
+      "doi": "10.1016/j.srs.2025.100219",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem vegetation drought water stress; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "ecosystem",
+        "vegetation"
+      ],
+      "title": "Vegetation browning as an indicator of drought impact and ecosystem resilience",
+      "venue": "Science of Remote Sensing",
+      "year": 2025
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Actual public DOI metadata, convenience sample. No abstracts or full text.",
+  "source": "Crossref REST API"
+}

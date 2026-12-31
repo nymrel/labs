@@ -1,0 +1,28 @@
+{
+  "lane": "sky",
+  "adapter": "rubin_fink_lsst_public_diasource",
+  "endpoint": "https://api.lsst.fink-portal.org/api/v1/sources",
+  "method": "GET",
+  "documentation": "https://doc.lsst.fink-broker.org/services/api/diaobjectid/",
+  "data_policy": "https://rubinobservatory.org/for-scientists/data-policy",
+  "citation_guidance": "https://prompt-products.lsst.io/cite.html",
+  "quality_guidance": [
+    "https://doc.lsst.fink-broker.org/data/quality/",
+    "https://doc.lsst.fink-broker.org/data/issues/"
+  ],
+  "source_scope": "world-public Rubin alert light curves via designated broker only; no proprietary images or annual release",
+  "source_rights": "Rubin data policy DPOL-301 and FAQ permit world-public alert data and light curves to be shared with anyone. Upstream original data are not licensed under Nymrel's code license; preserve attribution. Fink source code has a distinct Apache 2.0 license, not a blanket third-party data license.",
+  "max_explicit_objects_per_request": 8,
+  "max_response_bytes": 2000000,
+  "max_records": 10000,
+  "no_retry": true,
+  "no_registration": true,
+  "no_paid_service": true,
+  "no_submission": true,
+  "documented_example_object_ids": [
+    "313761043604045880",
+    "313699514821640259"
+  ],
+  "column_provenance": "https://doc.lsst.fink-broker.org/services/api/definitions/",
+  "release_policy": "Do not package rubin_public_example.json. Keep it as retained local evidence, reproducible from the public GET recipe. Publish only code, synthetic tests and aggregate/receipt documentation."
+}

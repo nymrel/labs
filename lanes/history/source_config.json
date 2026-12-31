@@ -1,0 +1,17 @@
+{
+  "provider": "Library of Congress",
+  "api_docs": "https://www.loc.gov/apis/json-and-yaml",
+  "api_item_schema": "https://www.loc.gov/apis/json-and-yaml/responses/item-and-resource/",
+  "api_rate_guidance": "https://www.loc.gov/apis/json-and-yaml/working-within-limits/",
+  "rights_guidance": "https://www.loc.gov/research-centers/prints-and-photographs/researcher-resources/copyright-and-rights-and-restrictions-information/",
+  "metadata_endpoint": "https://www.loc.gov/item/{reviewed_id}/?fo=json&at=item",
+  "scope": "Only admitted historical public urban/coarse context; metadata-only, no images or coordinates",
+  "live_fetch_default": false,
+  "network_timeout_seconds": 12,
+  "max_response_bytes": 1048576,
+  "max_requests_per_command": 1,
+  "minimum_inter_request_seconds": 3,
+  "max_retries": 0,
+  "allowlisted_item_ids": ["2007663014", "2016809579", "sanborn09315_007", "07006858"],
+  "live_fetch_status": "Attempted official JSON endpoint 2026-12-31; cloud runtime timed out after 12 seconds, zero bytes. No fabricated provider data. Public factual metadata inspected via indexed LOC pages."
+}

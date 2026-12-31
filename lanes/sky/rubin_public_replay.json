@@ -1,0 +1,96 @@
+{
+  "mode": "historical_no_lookahead_replay",
+  "actual_rows": 911,
+  "valid_dated_rows": 911,
+  "observed_bins": 85,
+  "first_mjd_tai_bin": 60989,
+  "last_mjd_tai_bin": 61405,
+  "flag_count_not_independent_events": 4,
+  "flagged_object_ids": [
+    "313699514821640259",
+    "313761043604045880"
+  ],
+  "flags": [
+    {
+      "observed_through_mjd_tai_bin": 61042,
+      "object_id": "313699514821640259",
+      "band": "i",
+      "score": 1.0,
+      "metrics": {
+        "baseline_nights": 6,
+        "recent_mjd_tai_bins": [
+          61041,
+          61042
+        ],
+        "baseline_median_flux_njy": -7642.704725,
+        "baseline_robust_scatter_njy": 524.9134551150004,
+        "min_abs_deviation": 54.928312106011056,
+        "direction": "increased"
+      },
+      "source_url": "https://lsst.fink-portal.org/313699514821640259"
+    },
+    {
+      "observed_through_mjd_tai_bin": 61043,
+      "object_id": "313699514821640259",
+      "band": "i",
+      "score": 1.0,
+      "metrics": {
+        "baseline_nights": 7,
+        "recent_mjd_tai_bins": [
+          61042,
+          61043
+        ],
+        "baseline_median_flux_njy": -7596.9756,
+        "baseline_robust_scatter_njy": 594.8345390399999,
+        "min_abs_deviation": 56.01712004673151,
+        "direction": "increased"
+      },
+      "source_url": "https://lsst.fink-portal.org/313699514821640259"
+    },
+    {
+      "observed_through_mjd_tai_bin": 61393,
+      "object_id": "313761043604045880",
+      "band": "i",
+      "score": 0.600623,
+      "metrics": {
+        "baseline_nights": 7,
+        "recent_mjd_tai_bins": [
+          61389,
+          61393
+        ],
+        "baseline_median_flux_njy": 15890.437,
+        "baseline_robust_scatter_njy": 425.2378493999992,
+        "min_abs_deviation": 12.01245313847701,
+        "direction": "decreased"
+      },
+      "source_url": "https://lsst.fink-portal.org/313761043604045880"
+    },
+    {
+      "observed_through_mjd_tai_bin": 61400,
+      "object_id": "313761043604045880",
+      "band": "i",
+      "score": 0.297973,
+      "metrics": {
+        "baseline_nights": 8,
+        "recent_mjd_tai_bins": [
+          61393,
+          61400
+        ],
+        "baseline_median_flux_njy": 15747.0275,
+        "baseline_robust_scatter_njy": 1151.4034685999998,
+        "min_abs_deviation": 5.9594611233409225,
+        "direction": "decreased"
+      },
+      "source_url": "https://lsst.fink-portal.org/313761043604045880"
+    }
+  ],
+  "limitations": [
+    "Candidate ranking only, not a discovery, novelty claim, classification, or calibrated probability.",
+    "Alerts are detection-selected difference-image flux, not total stellar flux or a complete light curve; non-detections and forced photometry are absent.",
+    "Same-band TAI MJD-night grouping approximates independent visits; detector/systematic correlations and season/cadence still matter.",
+    "Early LSST reliability scores are incompletely calibrated; raw flags, difference-image cutouts, forced photometry, external catalogues and independent astronomer review are required.",
+    "No moving-object linkage, orbital inference, exoplanet confirmation, or submitted observation.",
+    "No labeled astrophysical ground truth; false-positive rate and recall are unavailable. Repeated flags can share measurements."
+  ],
+  "input_sha256": "0c346fb2686c16e3591afb443e8892d29e4ddee5b5180ec7285273cb2391f29b"
+}

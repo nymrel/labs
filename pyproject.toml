@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nymrel-labs"
+version = "0.1.0"
+description = "Reproducible, evidence-driven scientific discovery workflows"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+nymrel-labs = "nymrel_labs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["nymrel_labs*", "lanes*"]
+exclude = ["tests*"]
+
+[tool.setuptools.package-data]
+"*" = ["sources.json","source.json","source-config.json","source_config.json"]

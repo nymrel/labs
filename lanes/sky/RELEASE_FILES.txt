@@ -1,0 +1,11 @@
+# Explicit public release allowlist, original code and source/aggregate evidence.
+lane.py
+replay.py
+test_sky.py
+README.md
+sources.json
+rubin_public_example.json.receipt.json
+rubin_public_replay.json
+RELEASE_FILES.txt
+# RETAIN locally; EXCLUDE raw provider response rubin_public_example.json,
+# generated tests.log, bytecode, and any future fetched snapshots.

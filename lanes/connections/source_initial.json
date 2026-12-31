@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source": "Crossref REST API",
+  "endpoint": "https://api.crossref.org/works",
+  "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+  "rights": "Crossref states that almost all metadata may be used for any purpose; some abstracts may be copyrighted. This adapter requests title, DOI, venue, publication date, record type and URL only. No abstracts/full texts, author/person records or personal data are copied.",
+  "max_rows_per_query": 8,
+  "queries": [
+    {"field": "Satellite/remote-sensing methods", "query": "remote sensing vegetation drought"},
+    {"field": "Plant physiology", "query": "plant drought photosynthesis vegetation"},
+    {"field": "Environmental ecology", "query": "ecosystem vegetation drought water stress"}
+  ],
+  "filters": "type:journal-article",
+  "select": "DOI,title,container-title,published,type,URL",
+  "note": "Each field is a retrieval cohort label, not a peer-reviewed classification. This convenience sample cannot establish novelty. The provider can change result ranking over time; committed evidence capture is used for deterministic offline replay."
+}

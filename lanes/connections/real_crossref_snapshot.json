@@ -1,0 +1,407 @@
+{
+  "queries": [
+    {
+      "cohort": "Satellite/remote-sensing methods",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-31T08:06:51.570037+00:00",
+      "returned": 8,
+      "url": "https://api.crossref.org/works?query.title=satellite+fluorescence+drought+photosynthesis+vegetation&rows=8&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Ctype%2CURL&filter=type%3Ajournal-article",
+      "usable": 8
+    },
+    {
+      "cohort": "Plant physiology",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-31T08:07:04.205331+00:00",
+      "returned": 8,
+      "url": "https://api.crossref.org/works?query.title=chlorophyll+fluorescence+water+stress+plant+physiology+photosynthesis&rows=8&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Ctype%2CURL&filter=type%3Ajournal-article",
+      "usable": 8
+    },
+    {
+      "cohort": "Environmental ecology",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-31T08:07:16.502376+00:00",
+      "returned": 8,
+      "url": "https://api.crossref.org/works?query.title=ecosystem+drought+fluorescence+photosynthesis+soil+moisture&rows=8&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Ctype%2CURL&filter=type%3Ajournal-article",
+      "usable": 8
+    }
+  ],
+  "records": [
+    {
+      "doi": "10.3390/rs11040378",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "drought",
+        "fluorescence",
+        "satellite",
+        "vegetation"
+      ],
+      "title": "Monitoring Drought Effects on Vegetation Productivity Using Satellite Solar-Induced Chlorophyll Fluorescence",
+      "venue": "Remote Sensing",
+      "year": 2019
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2021.148396",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "drought",
+        "fluorescence",
+        "satellite",
+        "vegetation",
+        "vegetation index"
+      ],
+      "title": "Is satellite Sun-Induced Chlorophyll Fluorescence more indicative than vegetation indices under drought condition?",
+      "venue": "Science of The Total Environment",
+      "year": 2021
+    },
+    {
+      "doi": "10.1002/joc.3370140307",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "satellite",
+        "vegetation"
+      ],
+      "title": "Satellite recorded vegetation response to drought in brazil",
+      "venue": "International Journal of Climatology",
+      "year": 1994
+    },
+    {
+      "doi": "10.1016/j.tplants.2026.07.012",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "fluorescence",
+        "satellite"
+      ],
+      "title": "Satellite fluorescence: seeing drought before plants turn brown",
+      "venue": "Trends in Plant Science",
+      "year": 2026
+    },
+    {
+      "doi": "10.3741/jkwra.2016.49.4.305",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "agriculture",
+        "drought",
+        "satellite",
+        "vegetation",
+        "vegetation index"
+      ],
+      "title": "Agricultural drought monitoring using the satellite-based vegetation index",
+      "venue": "Journal of Korea Water Resources Association",
+      "year": 2016
+    },
+    {
+      "doi": "10.1016/j.agrformet.2023.109622",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "satellite",
+        "vegetation"
+      ],
+      "title": "Global enhanced vegetation photosynthesis in urban environment and its drivers revealed by satellite solar-induced chlorophyll fluorescence data",
+      "venue": "Agricultural and Forest Meteorology",
+      "year": 2023
+    },
+    {
+      "doi": "10.1002/2016gl070842",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "satellite"
+      ],
+      "title": "Tundra photosynthesis captured by satellite‐observed solar‐induced chlorophyll fluorescence",
+      "venue": "Geophysical Research Letters",
+      "year": 2017
+    },
+    {
+      "doi": "10.1029/2020jg006136",
+      "field": "Satellite/remote-sensing methods",
+      "field_basis": "Crossref query.title=satellite fluorescence drought photosynthesis vegetation; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "vegetation",
+        "vegetation index"
+      ],
+      "title": "Global‐Scale Consistency of Spaceborne Vegetation Indices, Chlorophyll Fluorescence, and Photosynthesis",
+      "venue": "Journal of Geophysical Research: Biogeosciences",
+      "year": 2021
+    },
+    {
+      "doi": "10.1007/bf00033156",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence"
+      ],
+      "title": "The use of chlorophyll fluorescence nomenclature in plant stress physiology",
+      "venue": "Photosynthesis Research",
+      "year": 1990
+    },
+    {
+      "doi": "10.1007/bf00045294",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "remote sensing"
+      ],
+      "title": "Applications of chlorophyll fluorescence: In photosynthesis research, stress physiology, hydrobiology and remote sensing",
+      "venue": "Plant Growth Regulation",
+      "year": 1990
+    },
+    {
+      "doi": "10.2307/2404327",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "remote sensing"
+      ],
+      "title": "Applications of Chlorophyll II Fluorescence in Photosynthesis Research, Stress Physiology, Hydrobiology and Remote Sensing.",
+      "venue": "The Journal of Applied Ecology",
+      "year": 1990
+    },
+    {
+      "doi": "10.1007/bf00028527",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "plant physiology"
+      ],
+      "title": "Chlorophyll fluorescence as a tool in plant physiology",
+      "venue": "Photosynthesis Research",
+      "year": 1984
+    },
+    {
+      "doi": "10.1007/bf02921088",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "water stress"
+      ],
+      "title": "Influence of water stress on photosynthesis and variable chlorophyll fluorescence of potato leaves",
+      "venue": "Biologia plantarum",
+      "year": 1994
+    },
+    {
+      "doi": "10.1007/bf02365814",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "water stress"
+      ],
+      "title": "Effects of water stress on photosynthesis and chlorophyll fluorescence of five potato cultivars",
+      "venue": "Potato Research",
+      "year": 1989
+    },
+    {
+      "doi": "10.1071/pp98129",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis",
+        "water stress"
+      ],
+      "title": "Effects of water stress on photosynthesis, chlorophyll fluorescence and photoinhibition in wheat plants",
+      "venue": "Australian Journal of Plant Physiology",
+      "year": 1999
+    },
+    {
+      "doi": "10.17221/398/2017-pse",
+      "field": "Plant physiology",
+      "field_basis": "Crossref query.title=chlorophyll fluorescence water stress plant physiology photosynthesis; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "chlorophyll",
+        "fluorescence",
+        "photosynthesis"
+      ],
+      "title": "Effects of salt stress on water status, photosynthesis and chlorophyll fluorescence of rocket",
+      "venue": "Plant, Soil and Environment",
+      "year": 2017
+    },
+    {
+      "doi": "10.1038/s41467-024-54156-7",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "ecosystem",
+        "photosynthesis",
+        "soil moisture"
+      ],
+      "title": "Evidence for the acclimation of ecosystem photosynthesis to soil moisture",
+      "venue": "Nature Communications",
+      "year": 2024
+    },
+    {
+      "doi": "10.1016/j.jare.2025.06.080",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "ecosystem",
+        "soil moisture",
+        "vegetation"
+      ],
+      "title": "Soil moisture and ecosystem vegetation health effects on drought severity",
+      "venue": "Journal of Advanced Research",
+      "year": 2026
+    },
+    {
+      "doi": "10.1016/0002-1571(65)90002-6",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "soil moisture"
+      ],
+      "title": "Drought and soil moisture",
+      "venue": "Agricultural Meteorology",
+      "year": 1965
+    },
+    {
+      "doi": "10.2307/1928954",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "soil moisture"
+      ],
+      "title": "Drought Resistance and Soil Moisture",
+      "venue": "Ecology",
+      "year": 1927
+    },
+    {
+      "doi": "10.1061/(asce)0733-9437(1983)109:2(251)",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "soil moisture"
+      ],
+      "title": "Drought Analysis and Soil Moisture Prediction",
+      "venue": "Journal of Irrigation and Drainage Engineering",
+      "year": 1983
+    },
+    {
+      "doi": "10.1016/j.ecohyd.2026.100784",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "ecosystem",
+        "photosynthesis",
+        "soil moisture"
+      ],
+      "title": "An optimality method to quantify ecosystem-level soil moisture deficits responses via photosynthesis-hydraulics coordination",
+      "venue": "Ecohydrology &amp; Hydrobiology",
+      "year": 2026
+    },
+    {
+      "doi": "10.1175/2011jcli3733.1",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "soil moisture"
+      ],
+      "title": "Soil Moisture Drought in China, 1950–2006",
+      "venue": "Journal of Climate",
+      "year": 2011
+    },
+    {
+      "doi": "10.1016/j.ecolind.2021.108349",
+      "field": "Environmental ecology",
+      "field_basis": "Crossref query.title=ecosystem drought fluorescence photosynthesis soil moisture; retrieval cohort only",
+      "provenance": "public metadata",
+      "term_basis": "Exact title-phrase match using local lexicon v1.",
+      "terms": [
+        "drought",
+        "ecosystem",
+        "soil moisture",
+        "water use efficiency"
+      ],
+      "title": "The lagged effect and impact of soil moisture drought on terrestrial ecosystem water use efficiency",
+      "venue": "Ecological Indicators",
+      "year": 2021
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Actual public DOI metadata, convenience sample. No abstracts or full text.",
+  "source": "Crossref REST API"
+}

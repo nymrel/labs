@@ -1,0 +1,81 @@
+[
+  {
+    "doi": "10.9999/fixture-a",
+    "title": "Synthetic research record 10.9999/fixture-a",
+    "field": "remote sensing",
+    "field_basis": "Fictional fixture cohort",
+    "venue": "Synthetic Journal",
+    "year": 2025,
+    "terms": [
+      "water stress",
+      "vegetation",
+      "chlorophyll"
+    ],
+    "term_basis": "Explicit fixture labels",
+    "provenance": "synthetic fixture",
+    "outcome": {
+      "endpoint": "leaf water potential",
+      "intervention_or_exposure": "Treatment A",
+      "comparator": "Control",
+      "population": "Fixture greenhouse crop",
+      "measurement_method": "Pressure chamber",
+      "unit": "MPa",
+      "study_design": "randomized blocks",
+      "followup": "Day 14",
+      "effect_type": "mean difference",
+      "confidence_level": 95,
+      "estimate": 1,
+      "lower": 0.2,
+      "upper": 1.8,
+      "evidence_locator": "Fictional Table 2",
+      "review_basis": "Synthetic reviewer annotation"
+    }
+  },
+  {
+    "doi": "10.9999/fixture-b",
+    "title": "Synthetic research record 10.9999/fixture-b",
+    "field": "plant physiology",
+    "field_basis": "Fictional fixture cohort",
+    "venue": "Synthetic Journal",
+    "year": 2025,
+    "terms": [
+      "water stress",
+      "vegetation",
+      "leaf water potential"
+    ],
+    "term_basis": "Explicit fixture labels",
+    "provenance": "synthetic fixture",
+    "outcome": {
+      "endpoint": "leaf water potential",
+      "intervention_or_exposure": "Treatment A",
+      "comparator": "Control",
+      "population": "Fixture greenhouse crop",
+      "measurement_method": "Pressure chamber",
+      "unit": "MPa",
+      "study_design": "randomized blocks",
+      "followup": "Day 14",
+      "effect_type": "mean difference",
+      "confidence_level": 95,
+      "estimate": -1,
+      "lower": -1.8,
+      "upper": -0.2,
+      "evidence_locator": "Fictional Table 2",
+      "review_basis": "Synthetic reviewer annotation"
+    }
+  },
+  {
+    "doi": "10.9999/fixture-c",
+    "title": "Synthetic research record 10.9999/fixture-c",
+    "field": "ecology",
+    "field_basis": "Fictional fixture cohort",
+    "venue": "Synthetic Journal",
+    "year": 2025,
+    "terms": [
+      "water stress",
+      "vegetation",
+      "soil moisture"
+    ],
+    "term_basis": "Explicit fixture labels",
+    "provenance": "synthetic fixture"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "provider": "Fink public Rubin LSST alert service",
+  "endpoint": "https://api.lsst.fink-portal.org/api/v1/sources",
+  "source_url": "https://api.lsst.fink-portal.org/api/v1/sources?diaObjectId=313761043604045880%2C313699514821640259&columns=r%3AdiaObjectId%2Cr%3AdiaSourceId%2Cr%3AmidpointMjdTai%2Cr%3Aband%2Cr%3ApsfFlux%2Cr%3ApsfFluxErr%2Cr%3Areliability%2Cr%3Aglint_trail&output-format=json",
+  "data_scope": "world-public alert source photometry only",
+  "requested_object_ids": [
+    "313761043604045880",
+    "313699514821640259"
+  ],
+  "returned_object_ids": [
+    "313699514821640259",
+    "313761043604045880"
+  ],
+  "missing_object_ids": [],
+  "retrieved_at_utc": "2026-12-31T08:04:48.398452+00:00",
+  "row_count": 911,
+  "bytes": 192079,
+  "sha256": "0c346fb2686c16e3591afb443e8892d29e4ddee5b5180ec7285273cb2391f29b",
+  "status": "retrieved_public_observations",
+  "scientific_validation": "not_performed"
+}

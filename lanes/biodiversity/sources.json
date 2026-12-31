@@ -1,0 +1,32 @@
+{
+  "allowed_taxa": {
+    "2889173": {
+      "scientific_name": "Reynoutria japonica",
+      "countries": [
+        "US"
+      ],
+      "denominator_taxon_key": 6,
+      "taxonomy": "https://api.gbif.org/v1/species/match?name=Reynoutria%20japonica",
+      "invasive_profile": "https://www.invasivespeciesinfo.gov/terrestrial/plants/japanese-knotweed",
+      "note": "Common invasive plant in the US according to USDA NISIC educational profile; not a regulatory determination. Other taxa and regions need a fresh conservation and jurisdiction review."
+    }
+  },
+  "allowed_datasets": {
+    "cc63e998-fe1b-468d-94f1-6afcf494d0e4": {
+      "title": "BLM - National Invasive Species Information Management System - Plants",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "doi": "https://doi.org/10.15468/y4xndh",
+      "dataset_url": "https://www.gbif.org/dataset/cc63e998-fe1b-468d-94f1-6afcf494d0e4",
+      "metadata_url": "https://api.gbif.org/v1/dataset/cc63e998-fe1b-468d-94f1-6afcf494d0e4",
+      "citation": "Reitsma J (2023). BLM - National Invasive Species Information Management System - Plants. United States Geological Survey. Occurrence dataset https://doi.org/10.15468/y4xndh.",
+      "note": "The dataset documents a partial public-lands weed inventory, not the full distribution of any plant. Its all-Plantae denominator consists of indexed weed-inventory plant observations, not survey effort or all national flora. Dataset CC0 metadata validated 2026-12-31; individual queries also filter CC0."
+    }
+  },
+  "docs": [
+    "https://techdocs.gbif.org/en/openapi/v1/occurrence",
+    "https://www.gbif.org/terms/data-user",
+    "https://www.gbif.org/citation-guidelines",
+    "https://www.gbif.org/invasives"
+  ]
+}
