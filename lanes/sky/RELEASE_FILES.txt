@@ -9,3 +9,12 @@ rubin_public_replay.json
 RELEASE_FILES.txt
 # RETAIN locally; EXCLUDE raw provider response rubin_public_example.json,
 # generated tests.log, bytecode, and any future fetched snapshots.
+benchmark.py
+test_benchmark.py
+BENCHMARK_PROTOCOL.md
+benchmark_cohort.json
+benchmark_tag_receipt.json
+benchmark_manifest_proxy.json
+benchmark_result_proxy.json
+# EXCLUDE benchmark_tag_snapshot.local.json, benchmark_observations.local/
+# and benchmark_label_receipts.json (unconfirmed broker-response terms).

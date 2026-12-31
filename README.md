@@ -52,6 +52,8 @@ An unreviewed candidate is not a discovery. Report hashes allow reproducibility 
 
 The initial source replay exercises all six research adapters. Its public demo uses a synthetic sky example because the raw Fink snapshot is retained separately. Follow the Sky Hunter README to retrieve fresh public measurements. All other example data have source/rights documentation. The installed wheel includes code and configuration; the repository checkout supplies the replay fixtures and helper scripts.
 
+The first frozen three-object Rubin broker-tag recovery evaluation is documented in [Sky Hunter](lanes/sky/README.md#frozen-broker-tag-proxy-benchmark-2026-12-31): 1,053 actual source rows, all three abstained due to insufficient same-band history; no scientific sensitivity or false-positive estimate. The raw source snapshots are not distributed.
+
 The public sample is a bounded evidence workbench, not a continuously running observatory. Current results include good abstentions, known-event replay and reading leads. The research roadmap distinguishes future scientifically validated capabilities from the working implementation.
 
 See [research protocol](docs/RESEARCH_PROTOCOL.md), [data rights](docs/DATA_RIGHTS.md) and [roadmap](docs/ROADMAP.md).

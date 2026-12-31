@@ -1,0 +1,6 @@
+{
+  "url": "https://api.lsst.fink-portal.org/api/v1/tags?tag=snia_in_tns&n=8&startdate=2026-12-01&stopdate=2026-12-15&columns=r%3AdiaObjectId%2Cr%3AmidpointMjdTai&output-format=json",
+  "bytes": 582,
+  "sha256": "4049440b951e1f75346b5ad31290ba7023bac8ab755b3ff4dcd0e39ed675211a",
+  "row_count": 8
+}

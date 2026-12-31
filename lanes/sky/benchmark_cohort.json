@@ -1,0 +1,24 @@
+{
+  "cohort": [
+    {
+      "object_id": "170028510695916335",
+      "start": 61374,
+      "end": 61388,
+      "label": "target_event"
+    },
+    {
+      "object_id": "171194008855904310",
+      "start": 61374,
+      "end": 61388,
+      "label": "target_event"
+    },
+    {
+      "object_id": "171194030183415819",
+      "start": 61374,
+      "end": 61388,
+      "label": "target_event"
+    }
+  ],
+  "selection_rule_sha256": "a69ab40dd257baa695e8e0d2fd8f751b4daede6fa5a40720b25f028ee0b24a91",
+  "tag_response_sha256": "4049440b951e1f75346b5ad31290ba7023bac8ab755b3ff4dcd0e39ed675211a"
+}

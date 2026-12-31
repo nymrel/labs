@@ -1,0 +1,39 @@
+{
+  "methodology": "rubin-event-window-v1",
+  "dataset_kind": "actual_rubin",
+  "ranker_sha256": "6f7bc579360d907f7f372f02f60db2905a5eee53d7c43fb53a6a895b9d781e7c",
+  "selection_rule": "Frozen tag convenience cohort; positive-label proxy only, not independent event truth; all distinct non-development object IDs retained",
+  "cases": [
+    {
+      "object_id": "170028510695916335",
+      "start": 61374,
+      "end": 61388,
+      "label": "target_event",
+      "label_definition": "proxy: Fink alert tag snia_in_tns, externally sourced spectroscopic class, independent event-window adjudication absent",
+      "label_source_url": "https://api.lsst.fink-portal.org/api/v1/tags?tag=snia_in_tns&n=8&startdate=2026-12-01&stopdate=2026-12-15&columns=r%3AdiaObjectId%2Cr%3AmidpointMjdTai&output-format=json",
+      "observations_url": "https://api.lsst.fink-portal.org/api/v1/sources?diaObjectId=170028510695916335&columns=r%3AdiaObjectId%2Cr%3AdiaSourceId%2Cr%3AmidpointMjdTai%2Cr%3Aband%2Cr%3ApsfFlux%2Cr%3ApsfFluxErr%2Cr%3Areliability%2Cr%3Aglint_trail&output-format=json",
+      "observations_sha256": "2d1c0c8423e966cbc8ff2b7b1cf14ca8189a622ffe527b61da4f3dcf51644532"
+    },
+    {
+      "object_id": "171194008855904310",
+      "start": 61374,
+      "end": 61388,
+      "label": "target_event",
+      "label_definition": "proxy: Fink alert tag snia_in_tns, externally sourced spectroscopic class, independent event-window adjudication absent",
+      "label_source_url": "https://api.lsst.fink-portal.org/api/v1/tags?tag=snia_in_tns&n=8&startdate=2026-12-01&stopdate=2026-12-15&columns=r%3AdiaObjectId%2Cr%3AmidpointMjdTai&output-format=json",
+      "observations_url": "https://api.lsst.fink-portal.org/api/v1/sources?diaObjectId=171194008855904310&columns=r%3AdiaObjectId%2Cr%3AdiaSourceId%2Cr%3AmidpointMjdTai%2Cr%3Aband%2Cr%3ApsfFlux%2Cr%3ApsfFluxErr%2Cr%3Areliability%2Cr%3Aglint_trail&output-format=json",
+      "observations_sha256": "fb79ff705676ee60ec1617a62ab481868222e78bc61b10d99fb4ede6f3d15fe6"
+    },
+    {
+      "object_id": "171194030183415819",
+      "start": 61374,
+      "end": 61388,
+      "label": "target_event",
+      "label_definition": "proxy: Fink alert tag snia_in_tns, externally sourced spectroscopic class, independent event-window adjudication absent",
+      "label_source_url": "https://api.lsst.fink-portal.org/api/v1/tags?tag=snia_in_tns&n=8&startdate=2026-12-01&stopdate=2026-12-15&columns=r%3AdiaObjectId%2Cr%3AmidpointMjdTai&output-format=json",
+      "observations_url": "https://api.lsst.fink-portal.org/api/v1/sources?diaObjectId=171194030183415819&columns=r%3AdiaObjectId%2Cr%3AdiaSourceId%2Cr%3AmidpointMjdTai%2Cr%3Aband%2Cr%3ApsfFlux%2Cr%3ApsfFluxErr%2Cr%3Areliability%2Cr%3Aglint_trail&output-format=json",
+      "observations_sha256": "c9c77b3040d1cfba636e655ff91bda0bccf539fd5d750d1e72a7022101bde007"
+    }
+  ],
+  "label_basis": "broker_tag_proxy"
+}

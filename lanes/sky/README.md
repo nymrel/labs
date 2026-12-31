@@ -119,3 +119,61 @@ establishes science-grade performance.
    independently review physical explanations and uncertainty, and retain
    disagreements and non-detections. Only authorized human astronomers can
    decide whether to submit observations or invest telescope time.
+
+## Frozen broker-tag proxy benchmark, 2026-12-31
+
+A framework for evaluating independently adjudicated event windows is implemented in
+`benchmark.py`. The loader pins the actual snapshot, manifest and ranker
+digests, separates abstentions/unknown labels from true negatives and
+computes object-level confusion counts, coverage and Wilson intervals.
+`test_benchmark.py` covers synthetic software cases only.
+
+The first frozen convenience cohort used a TNS SN Ia broker tag (see
+`BENCHMARK_PROTOCOL.md`, `benchmark_cohort.json` and the tag receipt).
+Eight tagged alerts resolved to three unique Rubin objects; 1,053 actual
+source observations were retrieved (400, 36, 617). **All three abstained**:
+the strict original ranker found no eligible in-window same-band histories.
+Thus proxy coverage and end-to-end tag recovery were 0/3 (Wilson 95% upper
+bound 56.15%); conditional recall, precision and FPR are undefined. No
+thresholds were changed. A TNS resolver query exposed an explicit SN Ia
+catalog type on one of three objects only, with a 2025 designation; the
+others had no type. This does not establish a December 2026 event-window
+label. The pilot is not a scientific accuracy estimate. Raw service
+responses stay local; `benchmark_observations.local/` is excluded from
+release. The exact retrieval URLs and hashes are documented in the
+manifest.
+
+Actual held-out scientific validation still needs independently adjudicated
+event windows AND matched hard-negative windows. Catalog class alone is
+not sufficient to establish whether a new change occurred in a given
+window. Cross-survey datasets such as the CC BY 4.0 ALeRCE labeled ZTF
+set (https://zenodo.org/records/4279623), BTSbot
+(https://zenodo.org/records/10839691), and nuclear-transient forced
+photometry (https://zenodo.org/records/21628415) are useful independent
+research resources but use different instruments or forced-photometry
+semantics; evaluating them with this Rubin-specific ranker would not
+validate its actual alert performance. Their verified archive sizes are
+~1.12 GB, 210 MB + 19.6 GB, and several separate 68–398 MB ZIPs
+(respectively; one 4.77 MB TDE ZIP and 852 KB class table also exist).
+Do not download wholesale to obtain a small benchmark.
+
+Reproduce offline when snapshots are available:
+```sh
+python -B -m unittest -v test_benchmark.py test_sky.py
+python -B benchmark.py benchmark_manifest_proxy.json benchmark_observations.local \
+  --manifest-sha256 568720be6d3b628dfa041ff67b75320b1b74730ccec170d550b1774e5a5ee02c
+```
+An independent replay reproduced all case statuses and metric denominators. The 31 quality-passing band/day opportunities each failed the seven-night same-band minimum (8, 10, and 13 by object; maximum eligible historical-night count 1, 4, and 4). This identifies insufficient observation coverage, not evidence that the underlying transients were absent.
+
+The direct CLI contains label_basis=broker_tag_proxy; the saved report adds
+interpretation of label verification. Missing snapshot paths produce
+abstentions, not verified observations. To retrieve exact objects from
+the public source, use `python -B lane.py fetch <object_id> --output
+benchmark_observations.local/<object_id>.json`. A new retrieval may differ;
+do not reuse the old digest if it does. Freeze a new dataset version
+before scoring.
+
+Sources: Fink [tag query documentation](https://doc.lsst.fink-broker.org/services/api/tagsearch/),
+[public tags](https://api.lsst.fink-portal.org/api/v1/tags),
+[resolver documentation](https://doc.lsst.fink-broker.org/services/api/resolver/),
+and [classification limits](https://doc.lsst.fink-broker.org/science/classification/).
