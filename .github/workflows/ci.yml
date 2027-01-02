@@ -1,0 +1,229 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  python-tests:
+    name: Python ${{ matrix.python-version }} on ubuntu-latest
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install editable package (zero runtime dependencies)
+        run: python -m pip install --no-deps -e .
+
+      - name: Verify CLI entrypoints
+        run: |
+          nymrel-labs --help
+          python -m nymrel_labs --help
+
+      - name: Run full engine, open-science verification, and 6-lane test suites
+        run: python -B run_checks.py
+
+      - name: Run reproducible offline demo replay and verify all 6 lane reports
+        run: |
+          out_dir="$(mktemp -d)/first-replay"
+          python -B demo.py --output-dir "$out_dir"
+          for lane in sky earth materials biodiversity connections history; do
+            nymrel-labs verify "$out_dir/$lane.json"
+          done
+          python -B - "$out_dir/workbench.html" <<'PY'
+          import pathlib, re, sys
+
+          html = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
+          assert "default-src 'none'" in html, "Missing strict air-gapped CSP header"
+          assert "Candidate rankings, not discoveries." in html, "Missing discovery disclaimer"
+          ext_tag = re.compile(
+              r"<(?:script|link|img|iframe|audio|video|source)\b[^>]+(?:src|href)\s*=\s*['\"]\s*https?://",
+              re.IGNORECASE,
+          )
+          assert not ext_tag.search(html), "External network resource detected in workbench.html"
+          print("PASS: Verified offline demo replay, 6 report digests, and air-gapped workbench.html.")
+          PY
+
+  hygiene-and-zero-leak:
+    name: Zero-Private-Leak, Excluded-Snapshot & Manifest Hygiene Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Verify zero private leaks, host paths, credentials, or excluded raw snapshots
+        run: |
+          python -B - <<'PY'
+          import hashlib, json, pathlib, re, sys
+
+          root = pathlib.Path(".").resolve()
+          digest_salt = "nymrel-labs:v1:"
+          token_re = re.compile(r"[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)*")
+          restricted_identifier_digests = frozenset({
+              "031143a2c22707f592b77bdfb242b7e6c674965cb9ac96f08923e4b5668f6f8a",
+              "0602fe6e0bebd26074a9c96e42591c85de4a31e12b5121d1661120b82273b831",
+              "0909af40e62029b4a6a4859a76c21726d9c3aeba2b38e87f694d1d6db39ef8a1",
+              "0a8e15379f58154dd18c4110d68f5bccd2f46ae76594c9a3537fdc51869bc8e0",
+              "1a30d8e5bd7d011e6acba9757fd677b43eead7c46c902a8f4878a436acc874db",
+              "25437a5e8c27082d3a58674744042a9e9fabbcc17a1b70bf783629ea02f56c3b",
+              "2ea8c1643e5c9ca565d498de92eb9e80232244b9c5e25921e2e73e3c2d979522",
+              "3eaf24f98324c263cea6a0bb674bd752c4f5b6eb8ea1fdd748e72201fd7297a8",
+              "45b1979eba3a882d66b0f3efa95dc18a7aade6c5d87ba9d066d41e9eb88d7d43",
+              "493a86eabdc3ce7209570b26db85a24a71bf94a3c7872ddc9d2da217ab72600c",
+              "546140e9a9bc31399d496f185dc30b4261b883873b3c83edfa40db0c66379c37",
+              "586902d18aaa355b3da39de029e156750a280313abd8d89953017a76fefb1d48",
+              "589671ebe6cb25fba5e9c04137823831c5c6e02763cd0f2c57c05e92e4da537f",
+              "673e10ece60dc307be98de69737e7aea8f6ba3d5eadbffda6e5619f930c24f69",
+              "6e90257973d6bf869203b0f731249a799556be8800561901308d2d69942c68e3",
+              "8b2f54ed9d5601ffa055efc3faab826f78e6102fcac5367923fbefbce803fcda",
+              "95c74fbb7a62f16e4c81dc398f0276ad000c91498c4c4fc54c77d32d085f61e3",
+              "98fc0c93f7b4a28f6de4c43e875a07a1f60204ec2321a6dfe062bf8725293b66",
+              "b06a832b2fe82a88efa7847db528b0cea1073f2f69a61fa5b5d78d312086bdbb",
+              "b28acb054aac8cf82d3f28b2fc8acf0a72b25e2c8399a62c258459ebec68e728",
+              "c336db5cbb56a02be9e1504aa69373d4c1682b28903ac31adf3a684205a871b3",
+              "c57f654cb92c648e83437a95ef00a95beaee352c19d5bff9dae0aba7a2c43a17",
+              "de805aca382972b99c3bed0f01c5ed70c8515fa8b50245564d83b5fc3d494d58",
+              "e712415679fcb5539e405f0321d6a4fb296c952dec786b3e65413e64e084c844",
+              "f1cfe439ae0dc1381c3853ddd7342b433afbea5fcd5886199b98b1eef316c6b1",
+              "fab41c7281586222f63f42d66dfd985ee9198c999fe9c1e98ec17a114e0169fe",
+          })
+
+          patterns = [
+              ("windows_home_path", re.compile(r"[A-Za-z]:\\+Users\\+[^\\\s\"'`<>|]+", re.IGNORECASE)),
+              ("windows_home_fwd", re.compile(r"[A-Za-z]:/Users/[^/\s\"'`<>|]+", re.IGNORECASE)),
+              ("macos_home_path", re.compile(r"(?:^|[\s\"'`(=\[])/Users/[A-Za-z0-9._-]+")),
+              ("linux_home_path", re.compile(r"(?:^|[\s\"'`(=\[])/home/[A-Za-z0-9._-]+")),
+              ("private_infra_host", re.compile(
+                  r"(?<![.\w-])[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:workers\.dev|pages\.dev|supabase\.co|vercel\.app|netlify\.app|neon\.tech|upstash\.io|r2\.dev|internal|local|lan|corp|home\.arpa)\b",
+                  re.IGNORECASE,
+              )),
+              ("stripe_secret", re.compile(r"\bsk_(?:live|test)_[A-Za-z0-9]{16,}\b")),
+              ("openai_secret", re.compile(r"\bsk-proj-[A-Za-z0-9_-]{16,}\b")),
+              ("anthropic_secret", re.compile(r"\bsk-ant-[A-Za-z0-9_-]{16,}\b")),
+              ("github_token", re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b")),
+              ("google_api_key", re.compile(r"\bAIza[0-9A-Za-z_-]{20,}\b")),
+              ("aws_access_key", re.compile(r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b")),
+              ("private_key_pem", re.compile("-----" + "BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----")),
+              ("credentialed_url", re.compile(r"\b(?:https?|postgres(?:ql)?|mysql|mongodb(?:\+srv)?|rediss?)://[^/\s@\"'`]+:[^/\s@\"'`]+@(?!example\.(?:com|org|net|test|invalid)\b)", re.IGNORECASE)),
+              ("hardcoded_auth_header", re.compile(r"\b(?:authorization|proxy-authorization)\s*:\s*(?:bearer|basic|token)\s+[A-Za-z0-9._~+/=-]{8,}", re.IGNORECASE)),
+          ]
+
+          def token_candidates(line: str) -> set[str]:
+              out = set()
+              for m in token_re.finditer(line):
+                  tok = m.group(0).lower()
+                  out.add(tok)
+                  if "-" in tok or "_" in tok:
+                      parts = re.split(r"[-_]", tok)
+                      for p in parts:
+                          if len(p) >= 5:
+                              out.add(p)
+                      for span in (2, 3):
+                          for i in range(len(parts) - span + 1):
+                              chunk = parts[i : i + span]
+                              out.add("-".join(chunk))
+                              out.add("_".join(chunk))
+              return out
+
+          skip_dirs = {".git", "__pycache__", "build", "dist", "runs", ".venv"}
+          excluded_raw_paths = [
+              "lanes/sky/rubin_public_example.json",
+              "lanes/sky/benchmark_tag_snapshot.local.json",
+              "lanes/sky/benchmark_observations.local",
+              "lanes/sky/benchmark_label_receipts.json",
+          ]
+
+          hits = []
+          for rel in excluded_raw_paths:
+              if (root / rel).exists():
+                  hits.append(f"[excluded_raw_snapshot] {rel}")
+
+          scanned = 0
+          for path in sorted(root.rglob("*")):
+              if not path.is_file():
+                  continue
+              if any(part in skip_dirs or part.endswith(".egg-info") for part in path.parts):
+                  continue
+              scanned += 1
+              rel = path.relative_to(root).as_posix()
+              text = path.read_text(encoding="utf-8", errors="ignore")
+              for idx, line in enumerate(text.splitlines(), start=1):
+                  for label, pat in patterns:
+                      if pat.search(line):
+                          hits.append(f"[{label}] {rel}:{idx}")
+                  for cand in token_candidates(line):
+                      if hashlib.sha256((digest_salt + cand).encode("utf-8")).hexdigest() in restricted_identifier_digests:
+                          hits.append(f"[restricted_identifier_digest] {rel}:{idx}")
+                          break
+
+          if hits:
+              print("ERROR: Public-repo zero-leak hygiene check failed:")
+              for h in hits:
+                  print(" ", h)
+              sys.exit(1)
+
+          manifest = json.loads((root / "RELEASE_MANIFEST.json").read_text(encoding="utf-8"))
+          manifest_entries = {entry["path"]: entry for entry in manifest["files"]}
+          manifest_errors = []
+          for rel, entry in sorted(manifest_entries.items()):
+              target = root / rel
+              if not target.is_file():
+                  manifest_errors.append(f"Missing manifest file: {rel}")
+                  continue
+              raw_lf = target.read_bytes().replace(b"\r\n", b"\n")
+              got_sha = hashlib.sha256(raw_lf).hexdigest()
+              if got_sha != entry["sha256"] or len(raw_lf) != entry["bytes"]:
+                  manifest_errors.append(
+                      f"Digest/size mismatch for {rel}: expected {entry['sha256'][:12]} ({entry['bytes']}B), "
+                      f"got {got_sha[:12]} ({len(raw_lf)}B)"
+                  )
+          repo_files = {
+              p.relative_to(root).as_posix()
+              for p in root.rglob("*")
+              if p.is_file()
+              and not any(part in skip_dirs or part.endswith(".egg-info") for part in p.parts)
+              and p.relative_to(root).as_posix() != "RELEASE_MANIFEST.json"
+          }
+          unlisted = sorted(repo_files - set(manifest_entries))
+          for rel in unlisted:
+              manifest_errors.append(f"File missing from RELEASE_MANIFEST.json: {rel}")
+
+          if manifest_errors:
+              print("ERROR: RELEASE_MANIFEST.json integrity check failed:")
+              for err in manifest_errors:
+                  print(" ", err)
+              sys.exit(1)
+
+          print(
+              f"PASS: Zero private leaks across {scanned} files, zero excluded raw snapshots, "
+              f"and {len(manifest_entries)} RELEASE_MANIFEST.json digests verified."
+          )
+          PY
