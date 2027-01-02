@@ -1,5 +1,10 @@
 # Nymrel Labs
 
+[![CI](https://github.com/nymrel/labs/actions/workflows/ci.yml/badge.svg)](https://github.com/nymrel/labs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776ab.svg)](pyproject.toml)
+[![Zero Dependencies](https://img.shields.io/badge/Runtime_Deps-0-22d3ee.svg)](pyproject.toml)
+
 An open-source, reproducible scientific discovery workbench for people and AI agents.
 Its purpose is to search **for questions worth investigating**, not to manufacture discoveries.
 
@@ -57,3 +62,16 @@ The first frozen three-object Rubin broker-tag recovery evaluation is documented
 The public sample is a bounded evidence workbench, not a continuously running observatory. Current results include good abstentions, known-event replay and reading leads. The research roadmap distinguishes future scientifically validated capabilities from the working implementation.
 
 See [research protocol](docs/RESEARCH_PROTOCOL.md), [data rights](docs/DATA_RIGHTS.md) and [roadmap](docs/ROADMAP.md).
+
+## Verification & Open-Source Ecosystem
+
+Every push and pull request runs automated CI verification (`.github/workflows/ci.yml`) on Python 3.11 and 3.12 with zero runtime dependencies:
+
+- Full engine, end-to-end open-science verification, and all six domain-lane test suites (`python -B run_checks.py`).
+- Offline deterministic `demo.py` replay across all six lanes with digest verification and air-gapped HTML workbench CSP checks.
+- Strict public-repository zero-leak hygiene checks, excluded raw broker snapshot checks, and `RELEASE_MANIFEST.json` SHA-256 digest verification.
+
+### Related Nymrel Open-Source Tools (Apache-2.0)
+
+- **[Nymrel AgentRail](https://github.com/nymrel/agentrail)** — Transactional checkpoints, copy-on-write workspace guardrails, crash-recovery WAL journal, and RFC 6962 Merkle proofs for AI agents.
+- **[Nymrel TraceForge](https://github.com/nymrel/traceforge)** — Local-first forensic debugger, deterministic cassette replay, cross-model diff engine, and zero-CDN HTML flamegraphs for AI agents.

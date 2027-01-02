@@ -3,6 +3,12 @@
   "scope": "original source, documented public factual metadata, source receipt and rights-reviewed fixtures; raw Rubin Fink snapshot excluded",
   "files": [
     {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 11185,
+      "sha256": "1bbef7a5c2f0476a2849f842eb8d66c93bd497b0153d6fa39547ce16d75bfa00",
+      "git_blob_sha": "fa4a988f1a588330883c8adfa959af2eefa27341"
+    },
+    {
       "path": ".gitignore",
       "bytes": 97,
       "sha256": "3b5cbe794b7712316924bc40e830c33b35a68a26ec3d2233023041795529a1f8",
@@ -22,9 +28,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 3530,
-      "sha256": "e4dfb18afd476d22f7f9458dab0d2892315e91d8245a809beaa724067320ad70",
-      "git_blob_sha": "da6bd6655ff80b7c96da686c065f3cce73a9f3dc"
+      "bytes": 4960,
+      "sha256": "33f693daec062bab76dbc5d3cab8981af0f1918aaeae2e8ed931cc910a3fa525",
+      "git_blob_sha": "1f563cee90ef00e6041c250e16e0db034c58a8a5"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -451,6 +457,12 @@
       "bytes": 9281,
       "sha256": "f9819b214314dd8d2b4c9e6000ea34590ce506b54defb261088a077b4f59a768",
       "git_blob_sha": "884e19a78f2c43c7e4f0177259f1170046c827ab"
+    },
+    {
+      "path": "tests/test_open_science_verification.py",
+      "bytes": 21991,
+      "sha256": "336f6a82a8e3ba56e8a3dd73cdb44f3a0a497662e5fc33d78e94fe9b9b99f2a3",
+      "git_blob_sha": "0b300cfb8d6f642737555685d193c9954c5a8c58"
     }
   ]
 }
